@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.3.2] - 2026-12-26
+
+- `com.menoustore.mantislodbatch`(v1.1.2): 共通認証`com.menoustore.license`の指定を`1.0.0`固定から`>=1.0.0 <2.0.0`に変更。認証を1.0.1以降へ更新しても競合警告が出ないようにした。機能・コードの変更なし
+
 ## [1.3.1] - 2026-10-07
 
 - `com.menoustore.mantislodbatch`(v1.1.1)のメニューを`Tools/軽量化検証/Mantis LODを一括生成`から`Meno Tools/Mantis LOD一括生成`に変更(README追従)
