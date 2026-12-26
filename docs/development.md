@@ -93,4 +93,7 @@ python .github/scripts/update_index.py packages/<name>/package.json <name> <vers
 - Stage Camera TriggerとParticle Range TriggerはUdonSharpです。スクリプト、Udon Program Asset、`SerializedUdonPrograms`、Prefabの参照がつながっているので、GUIDを変えず、まとめて確認します。
 - 範囲から人がいなくなったかの判定は、頭と足だけで「中か外か」を決めません。胸の高さだけの薄い範囲だと、中にいる人を外と誤ります。中に入った人を外すのは、頭も足も範囲から十分離れた時だけにします。
 - ワールドギミックの見た目は、作者が実際のワールドで使っていた物です。色、形、書体を変えません。
-- World Gimmicksの声の調整は、ワールドに1つだけ置く作りです。同じ人の声を変える別のツールがあると、こちらが手を引きます。
+- Voice Zoneは、ワールドに1つだけ置く作りです。同じ人の声を変える別のツールがあると、こちらが手を引きます。
+- 1つのパッケージに別々のギミックをまとめません。VCCの一覧で名前から中身が分かるように、ギミックごとに分けます（作者の決定）。
+- 1.5.0の `com.menoustore.worldgimmicks` は、1.6.0で3つに分けました。Prefabとスクリプトは元のGUIDを引き継いでいます。同時に入ると重複するので、`legacyPackages` で自動的に外します。この指定を消しません。
+- Program Tabletの見本の画像と裏表紙からは、元の公演の絵と題名を消してあります。公演の画像を同梱しません。

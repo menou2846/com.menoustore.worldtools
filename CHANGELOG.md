@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.6.0] - 2026-12-26
+
+- `com.menoustore.programtablet`(v0.1.0): 手に持って読めるパンフレット型のタブレットを追加
+- World Gimmicksを3つのパッケージに分割: `com.menoustore.voicezone`(v0.1.0) / `com.menoustore.reversiblepanel`(v0.1.0) / `com.menoustore.fademirror`(v0.1.0)。中身は同じ
+- `com.menoustore.worldgimmicks` は一覧から外した。入れている場合は、上の3つのどれかを入れると自動で外れるので、使っているものをすべて入れる
+
 ## [1.5.0] - 2026-12-26
 
 - `com.menoustore.visitorsboard`(v0.1.0): 来場者ボードと人数の推移グラフを追加

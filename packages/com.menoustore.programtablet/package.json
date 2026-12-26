@@ -1,0 +1,17 @@
+{
+  "name": "com.menoustore.programtablet",
+  "version": "0.1.0",
+  "displayName": "[worldtools] Program Tablet",
+  "description": "手に持って読める、パンフレット型のタブレット。画像を入れ替えて使います",
+  "unity": "2022.3",
+  "author": {
+    "name": "menou-store",
+    "url": "https://github.com/menou2846"
+  },
+  "dependencies": {
+    "com.unity.ugui": "1.0.0"
+  },
+  "vpmDependencies": {
+    "com.vrchat.worlds": ">=3.7.4"
+  }
+}

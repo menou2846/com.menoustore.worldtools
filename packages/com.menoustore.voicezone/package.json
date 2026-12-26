@@ -1,0 +1,20 @@
+{
+  "name": "com.menoustore.voicezone",
+  "version": "0.1.0",
+  "displayName": "[worldtools] Voice Zone",
+  "description": "同じ範囲にいる人どうしの、声の大きさと届く距離を変えるパネル",
+  "unity": "2022.3",
+  "author": {
+    "name": "menou-store",
+    "url": "https://github.com/menou2846"
+  },
+  "dependencies": {
+    "com.unity.textmeshpro": "3.0.6"
+  },
+  "vpmDependencies": {
+    "com.vrchat.worlds": ">=3.7.4"
+  },
+  "legacyPackages": [
+    "com.menoustore.worldgimmicks"
+  ]
+}

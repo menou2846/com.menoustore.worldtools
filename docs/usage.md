@@ -10,7 +10,10 @@
 | ワールドギミック | 🔓 [Particle Range Trigger](#particle-range-trigger) | パッケージ内の `Prefabs/パーティクルコライダー.prefab` |
 | ワールドギミック | 🔓 [Visitors Board](#visitors-board) | パッケージ内の `Prefabs/MenoVisitorsBoard_*.prefab` |
 | ワールドギミック | 🔓 [Smart Teleport](#smart-teleport) | パッケージ内の `Prefabs/MenoSmartTeleport_*.prefab` |
-| ワールドギミック | 🔓 [World Gimmicks](#world-gimmicks) | パッケージ内の `Prefabs` の3種類 |
+| ワールドギミック | 🔓 [Voice Zone](#voice-zone) | パッケージ内の `Prefabs/MenoVoiceZone.prefab` |
+| ワールドギミック | 🔓 [Reversible Panel](#reversible-panel) | パッケージ内の `Prefabs/MenoReversiblePanel_Set.prefab` |
+| ワールドギミック | 🔓 [Fade Mirror](#fade-mirror) | パッケージ内の `Prefabs/MenoFadeMirror.prefab` |
+| ワールドギミック | 🔓 [Program Tablet](#program-tablet) | パッケージ内の `Prefabs/StageProgramTablet_Set.prefab` |
 | クレジット | 🔓 [Credit Tools](#credit-tools) | `Meno Tools > Credit` |
 | ワールド軽量化 | 🔒 [Mantis LOD Batch Generator](#mantis-lod-batch-generator) | `Meno Tools > Mantis LOD一括生成` |
 
@@ -74,11 +77,11 @@ Prefabは、Projectウィンドウの `Packages` 内、`[worldtools]` で始ま�
 
 暗転してから移動します。`MenoSmartTeleport_Interact`（押す）か `MenoSmartTeleport_Trigger`（入る）を置き、`Destination` に移動先を入れます。
 
-## World Gimmicks
+## Voice Zone
 
 文字の表示にTextMeshProを使います。先に `Window > TextMeshPro > Import TMP Essential Resources` を実行してください。
 
-### 声の届く範囲の調整
+声の届く範囲を調整するギミックです。
 
 `MenoVoiceZone.prefab`。同じ範囲の中にいる人どうしだけ、声の大きさと届く距離を変えます。他のマイクや音響ツールは要りません。
 
@@ -97,16 +100,44 @@ Prefabは、Projectウィンドウの `Packages` 内、`[worldtools]` で始ま�
 - 声を変える別のツールと同じ人に同時に使うと、こちらが手を引きます。
 - 範囲から出た時とOFFにした時は、変える前の声に戻ります。
 
-### 両面パネル
+## Reversible Panel
+
+両面パネルです。
 
 `MenoReversiblePanel_Set.prefab`。手に持って、使うボタンで裏返せる板です。動きは各自の画面だけで、他の人には見えません。
 
 - 絵は `MenoReversiblePanel_Front` / `_Back` のマテリアルを複製し、画像（横42:縦30）を入れて差し替えます。
 - 下の看板を押すと、元の位置と表に戻ります。
 
-### 濃さを変えられるミラー
+## Fade Mirror
+
+文字の表示にTextMeshProを使います。先に `Window > TextMeshPro > Import TMP Essential Resources` を実行してください。
+
+濃さを変えられるミラーです。
 
 `MenoFadeMirror.prefab`。鏡の表示と濃さを各自で変えられます。濃さは保存され、次に来た時も同じになります。
+
+## Program Tablet
+
+手に持って読める、パンフレット型のタブレットです。一人に1台ずつ出るので、ページも置き場所も各自で変えられます。
+
+1. `StageProgramTablet_Set.prefab` をシーンに1つ置きます。入室すると、この場所に開いた状態で現れます。上のボタンを押すと、元の場所に戻ります。
+2. `StageProgramTablet` の `Performance Title` に公演名を入れます。英語の題名は、子の `Reader / Reading / English title` の文字を変えます。
+3. `Pages` に見開きの画像を読む順番で入れます。最初の3枚は見本です。
+4. 客席など別の場所から呼び出したい時は、`StageProgramTabletAudienceButton.prefab` を置き、`Manager` に2の `StageProgramTablet` を指定します。押した人の正面に開きます。ボタンは複製して増やせます。
+
+| 操作 | 内容 |
+|---|---|
+| つかむ | 本体をつかんで動かします。放した場所に残ります |
+| 追従する | 自分の前に付いてきます。もう一度押すと、その場に残ります |
+| ここに固定 | 今の場所で動かなくなります。もう一度押すと外れます |
+| 矢印 | ページをめくります |
+| 歯車 | 大きさと明るさを変えます。デスクトップでは距離と高さも変えられます |
+
+- 画像は、見開き1枚を画像1枚で作ります。目安は横1548、縦1092です。縦横を4の倍数にすると、容量を抑えられます。
+- 裏表紙を変える時は、`BackCover` のマテリアルを複製して画像を差し替え、子の `Reader / BackCover` に付けます。
+- `StageProgramTabletGrip.prefab` は自動で使われる部品です。シーンには置きません。
+- 題名に特殊な漢字や記号を使うと、表示されないことがあります。
 
 ## Credit Tools
 

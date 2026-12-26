@@ -16,7 +16,10 @@ menou-store が公開しているVRChat**ワールド**制作用のツール・�
 | 🔓 無料 | **[Particle Range Trigger](docs/usage.md#particle-range-trigger)** | プレイヤーがトリガーColliderに入っている間だけParticleSystemを再生する省エネギミック(UdonSharp) |
 | 🔓 無料 | **[Visitors Board](docs/usage.md#visitors-board)** | いま居る人と来た人を表示する来場者ボードと、人数の推移グラフ(UdonSharp) |
 | 🔓 無料 | **[Smart Teleport](docs/usage.md#smart-teleport)** | 暗転してから移動するテレポート。押すタイプと入るタイプ(UdonSharp) |
-| 🔓 無料 | **[World Gimmicks](docs/usage.md#world-gimmicks)** | 声の届く範囲の調整、両面パネル、濃さを変えられるミラーのセット(UdonSharp) |
+| 🔓 無料 | **[Voice Zone](docs/usage.md#voice-zone)** | 同じ範囲にいる人どうしの、声の大きさと届く距離を変えるパネル(UdonSharp) |
+| 🔓 無料 | **[Reversible Panel](docs/usage.md#reversible-panel)** | 手に持って裏返せる、両面に絵を貼れるパネル(UdonSharp) |
+| 🔓 無料 | **[Fade Mirror](docs/usage.md#fade-mirror)** | 表示と濃さを各自で変えられるミラー(UdonSharp) |
+| 🔓 無料 | **[Program Tablet](docs/usage.md#program-tablet)** | 手に持って読める、パンフレット型のタブレット。画像を入れ替えて使う(UdonSharp) |
 | 🔓 無料 | **[Credit Tools](docs/usage.md#credit-tools)** | クレジット掲示板の作成と、使っている素材の作者・規約の管理(エディタ拡張) |
 | 🔒 **FANBOX限定(要パスワード認証)** | **[Mantis LOD Batch Generator](docs/usage.md#mantis-lod-batch-generator)** | Mantis LOD EditorのAPIを使いLOD1/LOD2メッシュとLODGroupを一括自動生成するエディタ拡張(要Mantis LOD Editor別途購入) |
 
@@ -32,7 +35,7 @@ menou-store が公開しているVRChat**ワールド**制作用のツール・�
 
 - Unity 2022.3以降
 - Stage Camera Trigger / Particle Range Trigger / Visitors Board / Smart Teleport：VRChat SDK - Worlds 3.5.0以降（UdonSharpを含む）。
-- World Gimmicks / Credit Tools：VRChat SDK - Worlds 3.7.4以降。
+- Voice Zone / Reversible Panel / Fade Mirror / Program Tablet / Credit Tools：VRChat SDK - Worlds 3.7.4以降。
 - Mantis LOD Batch Generator：Mantis LOD Editor（有償・別途購入）、共通認証。VRChat SDK不要。
 
 ## VCC(VRChat Creator Companion)での導入方法

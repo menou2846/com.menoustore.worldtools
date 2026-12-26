@@ -1,0 +1,14 @@
+{
+  "name": "com.menoustore.reversiblepanel.Runtime",
+  "rootNamespace": "",
+  "references": [
+    "UdonSharp.Runtime",
+    "UdonSharp.Lib",
+    "VRC.Udon",
+    "VRC.SDKBase",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [],
+  "autoReferenced": true
+}

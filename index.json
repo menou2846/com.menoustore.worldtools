@@ -255,29 +255,6 @@
         }
       }
     },
-    "com.menoustore.worldgimmicks": {
-      "versions": {
-        "0.1.0": {
-          "name": "com.menoustore.worldgimmicks",
-          "version": "0.1.0",
-          "displayName": "[worldtools] World Gimmicks",
-          "description": "両面パネル、濃さを変えられるミラー、声の届く範囲の調整のセット",
-          "unity": "2022.3",
-          "author": {
-            "name": "menou-store",
-            "url": "https://github.com/menou2846"
-          },
-          "dependencies": {
-            "com.unity.textmeshpro": "3.0.6"
-          },
-          "vpmDependencies": {
-            "com.vrchat.worlds": ">=3.7.4"
-          },
-          "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/Releases/com.menoustore.worldgimmicks-0.1.0.zip",
-          "zipSHA256": "1e7ccbfb553523e6a909aaeb4be6e33d4f8c6aee89643139b999551096a51397"
-        }
-      }
-    },
     "com.menoustore.credittools": {
       "versions": {
         "0.1.0": {
@@ -298,6 +275,105 @@
           },
           "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/Releases/com.menoustore.credittools-0.1.0.zip",
           "zipSHA256": "0f5c1cbfaf10ece9091fd24027eef68ea07f4d800cc602e8f0ea61d289b909a9"
+        }
+      }
+    },
+    "com.menoustore.voicezone": {
+      "versions": {
+        "0.1.0": {
+          "name": "com.menoustore.voicezone",
+          "version": "0.1.0",
+          "displayName": "[worldtools] Voice Zone",
+          "description": "同じ範囲にいる人どうしの、声の大きさと届く距離を変えるパネル",
+          "unity": "2022.3",
+          "author": {
+            "name": "menou-store",
+            "url": "https://github.com/menou2846"
+          },
+          "dependencies": {
+            "com.unity.textmeshpro": "3.0.6"
+          },
+          "vpmDependencies": {
+            "com.vrchat.worlds": ">=3.7.4"
+          },
+          "legacyPackages": [
+            "com.menoustore.worldgimmicks"
+          ],
+          "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/Releases/com.menoustore.voicezone-0.1.0.zip",
+          "zipSHA256": "fe663d0aa26040dcf03db4ce6038be4871ed50dba29484d451b865554bb9c83b"
+        }
+      }
+    },
+    "com.menoustore.reversiblepanel": {
+      "versions": {
+        "0.1.0": {
+          "name": "com.menoustore.reversiblepanel",
+          "version": "0.1.0",
+          "displayName": "[worldtools] Reversible Panel",
+          "description": "手に持って裏返せる、両面に絵を貼れるパネル",
+          "unity": "2022.3",
+          "author": {
+            "name": "menou-store",
+            "url": "https://github.com/menou2846"
+          },
+          "dependencies": {},
+          "vpmDependencies": {
+            "com.vrchat.worlds": ">=3.7.4"
+          },
+          "legacyPackages": [
+            "com.menoustore.worldgimmicks"
+          ],
+          "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/Releases/com.menoustore.reversiblepanel-0.1.0.zip",
+          "zipSHA256": "a3acdc65fd6f5bdda0874d6b6e621f02a90f869cb64dd1bb53dad8d24b28dc9e"
+        }
+      }
+    },
+    "com.menoustore.fademirror": {
+      "versions": {
+        "0.1.0": {
+          "name": "com.menoustore.fademirror",
+          "version": "0.1.0",
+          "displayName": "[worldtools] Fade Mirror",
+          "description": "表示と濃さを各自で変えられるミラー",
+          "unity": "2022.3",
+          "author": {
+            "name": "menou-store",
+            "url": "https://github.com/menou2846"
+          },
+          "dependencies": {
+            "com.unity.textmeshpro": "3.0.6"
+          },
+          "vpmDependencies": {
+            "com.vrchat.worlds": ">=3.7.4"
+          },
+          "legacyPackages": [
+            "com.menoustore.worldgimmicks"
+          ],
+          "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/Releases/com.menoustore.fademirror-0.1.0.zip",
+          "zipSHA256": "c130b04dc31d14b76daaaf1dfbe0e6939e9ba2bae287898765b0b003585dbf56"
+        }
+      }
+    },
+    "com.menoustore.programtablet": {
+      "versions": {
+        "0.1.0": {
+          "name": "com.menoustore.programtablet",
+          "version": "0.1.0",
+          "displayName": "[worldtools] Program Tablet",
+          "description": "手に持って読める、パンフレット型のタブレット。画像を入れ替えて使います",
+          "unity": "2022.3",
+          "author": {
+            "name": "menou-store",
+            "url": "https://github.com/menou2846"
+          },
+          "dependencies": {
+            "com.unity.ugui": "1.0.0"
+          },
+          "vpmDependencies": {
+            "com.vrchat.worlds": ">=3.7.4"
+          },
+          "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/Releases/com.menoustore.programtablet-0.1.0.zip",
+          "zipSHA256": "3229be5d3384bf388727ca5c1f43654d7d65e81e50c4a460a3b21abe3c744694"
         }
       }
     }
