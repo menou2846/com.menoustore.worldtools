@@ -32,6 +32,14 @@ Prefabは、Projectウィンドウの `Packages` 内、`[worldtools]` で始ま�
 - 誰か1人でも範囲内にいればカメラが動き、全員が出ると止まります。
 - 止まっている間は、モニターの映像が更新されません。
 
+### 床ガイド
+
+カメラが動く範囲を、床の枠と文字で見せる機能です。先に `Window > TextMeshPro > Import TMP Essential Resources` を実行してください。
+
+1. トリガーのBox Colliderが付いたオブジェクトを選びます。
+2. `Meno Tools > Stage Camera > 選択したトリガーに床ガイドを付ける` を押します。
+3. 範囲を動かすと、枠も自動で付いてきます。文字は `_GuideLink` の `Label Text` で変えます。
+
 ## Particle Range Trigger
 
 プレイヤーが範囲内にいる間だけパーティクルを再生し、誰もいないときの負荷を減らします。

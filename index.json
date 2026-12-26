@@ -1,5 +1,5 @@
 {
-  "name": "menou-store Private VPM Listing",
+  "name": "menou-store World Tools",
   "author": "menou-store",
   "id": "dev.menou2846.com.menoustore.worldtools",
   "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/index.json",
@@ -37,6 +37,25 @@
           },
           "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/Releases/com.menoustore.stagecameratrigger-1.0.1.zip",
           "zipSHA256": "7d41cd561c9d15189f88f7860bb08596a8227e6597bbc53f875cde53e0d5ac14"
+        },
+        "1.1.0": {
+          "name": "com.menoustore.stagecameratrigger",
+          "version": "1.1.0",
+          "displayName": "[worldtools] Stage Camera Trigger",
+          "description": "トリガーに人がいる間だけ舞台カメラを動かし、描画の負荷を抑えるカメラギミック（範囲を床に表示する床ガイドつき）",
+          "unity": "2022.3",
+          "author": {
+            "name": "menou-store",
+            "url": "https://github.com/menou2846"
+          },
+          "vpmDependencies": {
+            "com.vrchat.worlds": ">=3.5.0"
+          },
+          "dependencies": {
+            "com.unity.textmeshpro": "3.0.6"
+          },
+          "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/Releases/com.menoustore.stagecameratrigger-1.1.0.zip",
+          "zipSHA256": "8a3b700fd97f2936fc399d980df0469496c4b30627e5fd55d5e9bca9e6d0e273"
         }
       }
     },
@@ -73,6 +92,22 @@
           },
           "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/Releases/com.menoustore.particlerangetrigger-1.0.1.zip",
           "zipSHA256": "d8f4affda844c4a4f700a92e108615851a9285fcbbc647358e8eb8062d33ec33"
+        },
+        "1.0.2": {
+          "name": "com.menoustore.particlerangetrigger",
+          "version": "1.0.2",
+          "displayName": "[worldtools] Particle Range Trigger",
+          "description": "プレイヤーがトリガーColliderに入っている間だけ登録したParticleSystemを再生し、範囲外では停止してCPU/描画コストを省く省エネギミック(UdonSharp)",
+          "unity": "2022.3",
+          "author": {
+            "name": "menou-store",
+            "url": "https://github.com/menou2846"
+          },
+          "vpmDependencies": {
+            "com.vrchat.worlds": ">=3.5.0"
+          },
+          "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/Releases/com.menoustore.particlerangetrigger-1.0.2.zip",
+          "zipSHA256": "09f05c606b47e37e111f7e16c0df8e58e854fa50b46a29b64d2cc6f4fba4bcb4"
         }
       }
     },

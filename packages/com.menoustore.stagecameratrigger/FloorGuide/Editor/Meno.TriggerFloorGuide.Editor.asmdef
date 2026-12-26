@@ -1,0 +1,12 @@
+{
+  "name": "Meno.TriggerFloorGuide.Editor",
+  "rootNamespace": "",
+  "references": [
+    "Meno.TriggerFloorGuide",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}

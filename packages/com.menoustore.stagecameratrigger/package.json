@@ -1,8 +1,8 @@
 {
   "name": "com.menoustore.stagecameratrigger",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "displayName": "[worldtools] Stage Camera Trigger",
-  "description": "プレイヤーがトリガーColliderに入っている間だけ舞台カメラを有効化し、RenderTexture描画コストを省く省エネ監視カメラギミック(UdonSharp)",
+  "description": "トリガーに人がいる間だけ舞台カメラを動かし、描画の負荷を抑えるカメラギミック（範囲を床に表示する床ガイドつき）",
   "unity": "2022.3",
   "author": {
     "name": "menou-store",
@@ -10,5 +10,8 @@
   },
   "vpmDependencies": {
     "com.vrchat.worlds": ">=3.5.0"
+  },
+  "dependencies": {
+    "com.unity.textmeshpro": "3.0.6"
   }
 }

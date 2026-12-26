@@ -13,7 +13,7 @@ if index_path.exists():
     index = json.loads(index_path.read_text(encoding="utf-8"))
 else:
     index = {
-        "name": "menou-store Private VPM Listing",
+        "name": "menou-store World Tools",
         "author": "menou-store",
         "id": f"dev.menou2846.{repo.split('/')[-1]}",
         "url": f"https://raw.githubusercontent.com/{repo}/master/index.json",

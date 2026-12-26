@@ -12,7 +12,7 @@ menou-store が公開しているVRChat**ワールド**制作用のツール・�
 
 | 配布区分 | VCCでの表示名（接頭辞 `[worldtools]` は省略） | 内容 |
 |---|---|---|
-| 🔓 無料 | **[Stage Camera Trigger](docs/usage.md#stage-camera-trigger)** | プレイヤーがトリガーColliderに入っている間だけ舞台カメラを有効化する省エネ監視カメラギミック(UdonSharp) |
+| 🔓 無料 | **[Stage Camera Trigger](docs/usage.md#stage-camera-trigger)** | プレイヤーが範囲にいる間だけ舞台カメラを動かす省エネギミック。範囲を床に表示する床ガイドつき(UdonSharp) |
 | 🔓 無料 | **[Particle Range Trigger](docs/usage.md#particle-range-trigger)** | プレイヤーがトリガーColliderに入っている間だけParticleSystemを再生する省エネギミック(UdonSharp) |
 | 🔒 **FANBOX限定(要パスワード認証)** | **[Mantis LOD Batch Generator](docs/usage.md#mantis-lod-batch-generator)** | Mantis LOD EditorのAPIを使いLOD1/LOD2メッシュとLODGroupを一括自動生成するエディタ拡張(要Mantis LOD Editor別途購入) |
 

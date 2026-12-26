@@ -80,9 +80,13 @@ python .github/scripts/update_index.py packages/<name>/package.json <name> <vers
 - **`vrc-get` での導入テスト:** Windowsでは環境変数 `LOCALAPPDATA` を差し替えても隔離されず、実際のVCC / ALCOMの設定に書き込まれます。テスト用リポジトリを追加したら、終わったあとに `vrc-get repo remove <id>` で外します。
 - **VCCのインストール先での開発:** VCCで更新すると、フォルダの中身がZIPの内容で上書きされます。開発は必ずgitの作業フォルダで行います。
 - **Unityのログ:** 複数のUnityを同時に開くと、同じ `Editor.log` に混ざることがあります。どのプロジェクトの出力かを確認します。
+- **スクリプトが読み込まれない:** `Packages` に入るスクリプトは、asmdefがないとコンパイルされません。UdonSharpでは、asmdefに加えて `*.USharp.asset`（U# Assembly Definition）も必要です。Stage Camera Trigger 1.0.1とParticle Range Trigger 1.0.1は、これがなくて動きませんでした。
+- **Prefabの変換済みデータがない:** UdonSharpのPrefabは `SerializedUdonPrograms` のアセットをGUIDで参照します。パッケージに含めないと、新しく入れたプロジェクトで参照が切れます。必ず同梱し、Program AssetとPrefabの両方が同じGUIDを指すことを確認します。
+- **導入テストのやり方:** `file:` 参照では上の2つを見逃すことがあります。配布するZIPを `Packages/<name>` に展開し、`Assets/SerializedUdonPrograms` がない状態で、コンパイルとPrefabの参照を確認します。
 
 ## このリポジトリ固有の注意
 
 - Mantis LOD Batch Generatorは有償のMantis LOD Editorを直接参照します。入っていないプロジェクトではコンパイルできないため、確認には導入済みのプロジェクトを使います。
 - Mantis LOD Batch GeneratorはUndoに対応していません。動作確認にはコピーしたSceneを使います。
+- 床ガイドの枠はUnity標準シェーダー、文字は同梱のZen Kaku Gothic New（OFL）です。元の見た目に合わせてあるので、色・書体の大きさ・太さ・影を変えません。
 - Stage Camera TriggerとParticle Range TriggerはUdonSharpです。スクリプト、Udon Program Asset、`SerializedUdonPrograms`、Prefabの参照がつながっているので、GUIDを変えず、まとめて確認します。

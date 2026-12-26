@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.4.0] - 2026-12-26
+
+- `com.menoustore.stagecameratrigger`(v1.1.0) / `com.menoustore.particlerangetrigger`(v1.0.2): VCCから入れるとスクリプトが読み込まれず、Prefabが動かない問題を修正
+- `com.menoustore.stagecameratrigger`(v1.1.0): カメラが動く範囲を床の枠と文字で見せる「床ガイド」を追加。範囲内の人が退出したりワープしたりした時に、カメラが動いたままになる問題を修正
+- VCC / ALCOMに表示されるリポジトリ名を `menou-store World Tools` に変更(IDとURLは変更なし)
+
 ## [1.3.2] - 2026-12-26
 
 - `com.menoustore.mantislodbatch`(v1.1.2): 共通認証`com.menoustore.license`の指定を`1.0.0`固定から`>=1.0.0 <2.0.0`に変更。認証を1.0.1以降へ更新しても競合警告が出ないようにした。機能・コードの変更なし
