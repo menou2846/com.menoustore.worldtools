@@ -1,6 +1,6 @@
 {
   "name": "com.menoustore.particlerangetrigger",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "displayName": "[worldtools] Particle Range Trigger",
   "description": "プレイヤーがトリガーColliderに入っている間だけ登録したParticleSystemを再生し、範囲外では停止してCPU/描画コストを省く省エネギミック(UdonSharp)",
   "unity": "2022.3",

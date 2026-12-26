@@ -1,0 +1,15 @@
+{
+  "name": "com.menoustore.smartteleport",
+  "version": "0.2.0",
+  "displayName": "[worldtools] Smart Teleport",
+  "description": "暗転つきで移動できるローカル完結のテレポート（Interact/Trigger対応）",
+  "unity": "2022.3",
+  "author": {
+    "name": "menou-store",
+    "url": "https://github.com/menou2846"
+  },
+  "dependencies": {},
+  "vpmDependencies": {
+    "com.vrchat.worlds": ">=3.5.0"
+  }
+}

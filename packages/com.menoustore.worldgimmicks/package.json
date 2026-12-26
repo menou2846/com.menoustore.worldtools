@@ -1,0 +1,17 @@
+{
+  "name": "com.menoustore.worldgimmicks",
+  "version": "0.1.0",
+  "displayName": "[worldtools] World Gimmicks",
+  "description": "両面パネル、濃さを変えられるミラー、声の届く範囲の調整のセット",
+  "unity": "2022.3",
+  "author": {
+    "name": "menou-store",
+    "url": "https://github.com/menou2846"
+  },
+  "dependencies": {
+    "com.unity.textmeshpro": "3.0.6"
+  },
+  "vpmDependencies": {
+    "com.vrchat.worlds": ">=3.7.4"
+  }
+}

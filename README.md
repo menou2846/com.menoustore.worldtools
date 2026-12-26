@@ -14,6 +14,10 @@ menou-store が公開しているVRChat**ワールド**制作用のツール・�
 |---|---|---|
 | 🔓 無料 | **[Stage Camera Trigger](docs/usage.md#stage-camera-trigger)** | プレイヤーが範囲にいる間だけ舞台カメラを動かす省エネギミック。範囲を床に表示する床ガイドつき(UdonSharp) |
 | 🔓 無料 | **[Particle Range Trigger](docs/usage.md#particle-range-trigger)** | プレイヤーがトリガーColliderに入っている間だけParticleSystemを再生する省エネギミック(UdonSharp) |
+| 🔓 無料 | **[Visitors Board](docs/usage.md#visitors-board)** | いま居る人と来た人を表示する来場者ボードと、人数の推移グラフ(UdonSharp) |
+| 🔓 無料 | **[Smart Teleport](docs/usage.md#smart-teleport)** | 暗転してから移動するテレポート。押すタイプと入るタイプ(UdonSharp) |
+| 🔓 無料 | **[World Gimmicks](docs/usage.md#world-gimmicks)** | 声の届く範囲の調整、両面パネル、濃さを変えられるミラーのセット(UdonSharp) |
+| 🔓 無料 | **[Credit Tools](docs/usage.md#credit-tools)** | クレジット掲示板の作成と、使っている素材の作者・規約の管理(エディタ拡張) |
 | 🔒 **FANBOX限定(要パスワード認証)** | **[Mantis LOD Batch Generator](docs/usage.md#mantis-lod-batch-generator)** | Mantis LOD EditorのAPIを使いLOD1/LOD2メッシュとLODGroupを一括自動生成するエディタ拡張(要Mantis LOD Editor別途購入) |
 
 必要なものだけ個別にインストールできます。必要な環境は[依存関係](#依存関係)を参照してください。
@@ -27,7 +31,8 @@ menou-store が公開しているVRChat**ワールド**制作用のツール・�
 ## 依存関係
 
 - Unity 2022.3以降
-- Stage Camera Trigger / Particle Range Trigger：VRChat SDK - Worlds 3.5.0以降（UdonSharpを含む）。
+- Stage Camera Trigger / Particle Range Trigger / Visitors Board / Smart Teleport：VRChat SDK - Worlds 3.5.0以降（UdonSharpを含む）。
+- World Gimmicks / Credit Tools：VRChat SDK - Worlds 3.7.4以降。
 - Mantis LOD Batch Generator：Mantis LOD Editor（有償・別途購入）、共通認証。VRChat SDK不要。
 
 ## VCC(VRChat Creator Companion)での導入方法

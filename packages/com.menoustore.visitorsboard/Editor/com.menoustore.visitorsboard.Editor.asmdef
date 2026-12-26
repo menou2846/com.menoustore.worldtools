@@ -1,0 +1,6 @@
+{
+  "name": "com.menoustore.visitorsboard.Editor",
+  "references": ["Unity.TextMeshPro"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

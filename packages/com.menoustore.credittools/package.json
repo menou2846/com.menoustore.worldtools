@@ -1,0 +1,17 @@
+{
+  "name": "com.menoustore.credittools",
+  "version": "0.1.0",
+  "displayName": "[worldtools] Credit Tools",
+  "description": "クレジット掲示板を作るCredit Boardと、素材の作者・規約を管理して書き出すCredit Manager",
+  "unity": "2022.3",
+  "author": {
+    "name": "menou-store",
+    "url": "https://github.com/menou2846"
+  },
+  "dependencies": {
+    "com.unity.textmeshpro": "3.0.6"
+  },
+  "vpmDependencies": {
+    "com.vrchat.worlds": ">=3.7.4"
+  }
+}

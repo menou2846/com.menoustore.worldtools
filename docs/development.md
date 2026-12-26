@@ -83,6 +83,7 @@ python .github/scripts/update_index.py packages/<name>/package.json <name> <vers
 - **スクリプトが読み込まれない:** `Packages` に入るスクリプトは、asmdefがないとコンパイルされません。UdonSharpでは、asmdefに加えて `*.USharp.asset`（U# Assembly Definition）も必要です。Stage Camera Trigger 1.0.1とParticle Range Trigger 1.0.1は、これがなくて動きませんでした。
 - **Prefabの変換済みデータがない:** UdonSharpのPrefabは `SerializedUdonPrograms` のアセットをGUIDで参照します。パッケージに含めないと、新しく入れたプロジェクトで参照が切れます。必ず同梱し、Program AssetとPrefabの両方が同じGUIDを指すことを確認します。
 - **導入テストのやり方:** `file:` 参照では上の2つを見逃すことがあります。配布するZIPを `Packages/<name>` に展開し、`Assets/SerializedUdonPrograms` がない状態で、コンパイルとPrefabの参照を確認します。
+- **変換済みデータが古いまま残る:** スクリプトを変えた時、Unityを一度動かしただけでは変換済みデータが更新されないことがあります。もう一度変換し、同梱した内容と変換結果が一致することを確認してからZIPにします。
 
 ## このリポジトリ固有の注意
 
@@ -90,3 +91,6 @@ python .github/scripts/update_index.py packages/<name>/package.json <name> <vers
 - Mantis LOD Batch GeneratorはUndoに対応していません。動作確認にはコピーしたSceneを使います。
 - 床ガイドの枠はUnity標準シェーダー、文字は同梱のZen Kaku Gothic New（OFL）です。元の見た目に合わせてあるので、色・書体の大きさ・太さ・影を変えません。
 - Stage Camera TriggerとParticle Range TriggerはUdonSharpです。スクリプト、Udon Program Asset、`SerializedUdonPrograms`、Prefabの参照がつながっているので、GUIDを変えず、まとめて確認します。
+- 範囲から人がいなくなったかの判定は、頭と足だけで「中か外か」を決めません。胸の高さだけの薄い範囲だと、中にいる人を外と誤ります。中に入った人を外すのは、頭も足も範囲から十分離れた時だけにします。
+- ワールドギミックの見た目は、作者が実際のワールドで使っていた物です。色、形、書体を変えません。
+- World Gimmicksの声の調整は、ワールドに1つだけ置く作りです。同じ人の声を変える別のツールがあると、こちらが手を引きます。

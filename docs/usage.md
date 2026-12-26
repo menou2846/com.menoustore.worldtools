@@ -8,6 +8,10 @@
 |---|---|---|
 | ワールドギミック | 🔓 [Stage Camera Trigger](#stage-camera-trigger) | パッケージ内の `Prefabs/舞台カメラ.prefab` |
 | ワールドギミック | 🔓 [Particle Range Trigger](#particle-range-trigger) | パッケージ内の `Prefabs/パーティクルコライダー.prefab` |
+| ワールドギミック | 🔓 [Visitors Board](#visitors-board) | パッケージ内の `Prefabs/MenoVisitorsBoard_*.prefab` |
+| ワールドギミック | 🔓 [Smart Teleport](#smart-teleport) | パッケージ内の `Prefabs/MenoSmartTeleport_*.prefab` |
+| ワールドギミック | 🔓 [World Gimmicks](#world-gimmicks) | パッケージ内の `Prefabs` の3種類 |
+| クレジット | 🔓 [Credit Tools](#credit-tools) | `Meno Tools > Credit` |
 | ワールド軽量化 | 🔒 [Mantis LOD Batch Generator](#mantis-lod-batch-generator) | `Meno Tools > Mantis LOD一括生成` |
 
 Prefabは、Projectウィンドウの `Packages` 内、`[worldtools]` で始まる各パッケージのフォルダにあります。
@@ -51,6 +55,84 @@ Prefabは、Projectウィンドウの `Packages` 内、`[worldtools]` で始ま�
 
 - 誰か1人でも範囲内にいれば再生し、全員が出ると止まります。
 - 止まるときは、表示中のパーティクルもすぐに消えます。
+
+## Visitors Board
+
+文字の表示にTextMeshProを使います。先に `Window > TextMeshPro > Import TMP Essential Resources` を実行してください。
+
+`Prefabs` の Compact / Standard / Event から選んで置きます。いま居る人と、来た人を表示します。
+
+### 人数の推移グラフ
+
+`MenoAttendanceTimeline.prefab`。置くだけで、その時いた人数の移り変わりを自動で記録し、グラフにします。設定やボタンはありません。記録はインスタンスが閉じると消えます。
+
+### 日本語が□になる時
+
+`Meno Tools > Visitors Board > 日本語が□になる時の修正` を1回押してください。
+
+## Smart Teleport
+
+暗転してから移動します。`MenoSmartTeleport_Interact`（押す）か `MenoSmartTeleport_Trigger`（入る）を置き、`Destination` に移動先を入れます。
+
+## World Gimmicks
+
+文字の表示にTextMeshProを使います。先に `Window > TextMeshPro > Import TMP Essential Resources` を実行してください。
+
+### 声の届く範囲の調整
+
+`MenoVoiceZone.prefab`。同じ範囲の中にいる人どうしだけ、声の大きさと届く距離を変えます。他のマイクや音響ツールは要りません。
+
+1. Prefabを置き、`Area_1` のBox Colliderを部屋や舞台の大きさに合わせます。
+2. 部屋を増やす時は `Area_1` を複製し、`Panel` の `Areas` に追加します。別の範囲にいる人どうしには効きません。
+3. パネル上段を押すとON/OFF、下段の − / ＋ で大きさ（1dBずつ）と距離（5mずつ）が変わります。操作は全員に反映されます。
+
+| 項目 | 内容 |
+|---|---|
+| Gain | 声の大きさ。VRChatの標準は15dB |
+| Far | 声が届く距離。標準は25m。小さくすると、声が外へ届きにくい部屋になります |
+| Near | この距離までは声が小さくなりません。標準は0m |
+| Speaker Area / Listener Area | 控室モニター。Listener側にいる人へ、Speaker側の声を届けます。どちらかが空なら無効です |
+
+- **ワールドに1つだけ**置いてください。範囲は重ねずに置きます。
+- 声を変える別のツールと同じ人に同時に使うと、こちらが手を引きます。
+- 範囲から出た時とOFFにした時は、変える前の声に戻ります。
+
+### 両面パネル
+
+`MenoReversiblePanel_Set.prefab`。手に持って、使うボタンで裏返せる板です。動きは各自の画面だけで、他の人には見えません。
+
+- 絵は `MenoReversiblePanel_Front` / `_Back` のマテリアルを複製し、画像（横42:縦30）を入れて差し替えます。
+- 下の看板を押すと、元の位置と表に戻ります。
+
+### 濃さを変えられるミラー
+
+`MenoFadeMirror.prefab`。鏡の表示と濃さを各自で変えられます。濃さは保存され、次に来た時も同じになります。
+
+## Credit Tools
+
+文字の表示にTextMeshProを使います。先に `Window > TextMeshPro > Import TMP Essential Resources` を実行してください。
+
+### Credit Board（クレジット掲示板）
+
+指定された表記をそのまま貼って、掲示板を作ります。
+
+1. `Meno Tools > Credit > Credit Board` を開き、本文に表記を貼ります。
+2. プリセット（シンプル、ダーク、クラシック、小型プレート）と色や文字の大きさを選びます。右側に見本が出ます。
+3. 「Sceneに生成」を押して、好きな場所へ動かします。
+4. 直す時は、掲示板を選んで「選択中のBoardを読み込む」→ 変更 →「選択中のBoardを更新」を押します。
+
+`Prefabs` に4種類の見本もあります。置いてから、同じ手順で文字を変えられます。子オブジェクトの名前は変えないでください。
+
+### Credit Manager
+
+シーンで使っている素材を一覧にし、作者、規約、表記の確認状況を管理して、クレジットを書き出します。シーンと素材は読むだけで、変更しません。
+
+1. `Meno Tools > Credit > Credit Manager` を開き、「新規作成…」で保存先を選びます。
+2. シーンを選んで「スキャン」を押し、見つかった素材を商品として登録します。
+3. 作者、URL、指定の表記、利用条件を書き、「DBを保存」を押します。
+4. 「出力」で Text / Markdown / CSV / JSON に書き出します。
+
+規約の内容は自動では判断しません。配布ページで確かめて入力してください。
 
 ## Mantis LOD Batch Generator
 

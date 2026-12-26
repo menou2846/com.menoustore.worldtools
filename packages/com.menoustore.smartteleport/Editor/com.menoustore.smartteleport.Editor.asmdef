@@ -1,0 +1,23 @@
+{
+    "name": "com.menoustore.smartteleport.Editor",
+    "rootNamespace": "MenoTools.SmartTeleport.Editor",
+    "references": [
+        "com.menoustore.smartteleport.Runtime",
+        "UdonSharp.Runtime",
+        "UdonSharp.Editor",
+        "VRC.Udon",
+        "VRC.Udon.Editor",
+        "VRC.SDKBase"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

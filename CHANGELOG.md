@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.5.0] - 2026-12-26
+
+- `com.menoustore.visitorsboard`(v0.1.0): 来場者ボードと人数の推移グラフを追加
+- `com.menoustore.smartteleport`(v0.2.0): 暗転つきのテレポートを追加
+- `com.menoustore.worldgimmicks`(v0.1.0): 声の届く範囲の調整、両面パネル、濃さを変えられるミラーを追加
+- `com.menoustore.credittools`(v0.1.0): クレジット掲示板と素材の管理ツールを追加
+- `com.menoustore.particlerangetrigger`(v1.0.3): 範囲内の人が退出したりワープしたりした時に、パーティクルが出たままになる問題を修正
+- `com.menoustore.stagecameratrigger`(v1.1.1): 胸の高さだけなど薄い範囲で、中に人がいてもカメラが止まることがある問題を修正
+
 ## [1.4.0] - 2026-12-26
 
 - `com.menoustore.stagecameratrigger`(v1.1.0) / `com.menoustore.particlerangetrigger`(v1.0.2): VCCから入れるとスクリプトが読み込まれず、Prefabが動かない問題を修正

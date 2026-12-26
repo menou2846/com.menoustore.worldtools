@@ -1,6 +1,6 @@
 {
   "name": "com.menoustore.stagecameratrigger",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "displayName": "[worldtools] Stage Camera Trigger",
   "description": "トリガーに人がいる間だけ舞台カメラを動かし、描画の負荷を抑えるカメラギミック（範囲を床に表示する床ガイドつき）",
   "unity": "2022.3",

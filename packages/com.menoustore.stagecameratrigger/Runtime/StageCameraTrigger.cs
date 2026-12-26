@@ -186,7 +186,12 @@ public class StageCameraTrigger : UdonSharpBehaviour
     {
         if(box==null)return;
         for(int i=0;i<playerBuffer.Length;i++)playerBuffer[i]=null;
-        VRCPlayerApi.GetPlayers(playerBuffer);playersInside=0;
+        VRCPlayerApi.GetPlayers(playerBuffer);
+        // すでに中にいる人は、頭も足も範囲から離れた時だけ外す（胸の高さだけの薄い範囲でも止めない）。
+        for(int i=playersInside-1;i>=0;i--){
+            var known=VRCPlayerApi.GetPlayerById(insideIds[i]);
+            if(!Utilities.IsValid(known)||FarFromBox(known.GetPosition())&&FarFromBox(known.GetTrackingData(VRCPlayerApi.TrackingDataType.Head).position))insideIds[i]=insideIds[--playersInside];
+        }
         for(int i=0;i<playerBuffer.Length;i++)if(Utilities.IsValid(playerBuffer[i])&&InsideBox(playerBuffer[i]))AddInside(playerBuffer[i]);
         if(targetCamera!=null)targetCamera.enabled=playersInside>0;
     }

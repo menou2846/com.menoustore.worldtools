@@ -56,6 +56,25 @@
           },
           "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/Releases/com.menoustore.stagecameratrigger-1.1.0.zip",
           "zipSHA256": "8a3b700fd97f2936fc399d980df0469496c4b30627e5fd55d5e9bca9e6d0e273"
+        },
+        "1.1.1": {
+          "name": "com.menoustore.stagecameratrigger",
+          "version": "1.1.1",
+          "displayName": "[worldtools] Stage Camera Trigger",
+          "description": "トリガーに人がいる間だけ舞台カメラを動かし、描画の負荷を抑えるカメラギミック（範囲を床に表示する床ガイドつき）",
+          "unity": "2022.3",
+          "author": {
+            "name": "menou-store",
+            "url": "https://github.com/menou2846"
+          },
+          "vpmDependencies": {
+            "com.vrchat.worlds": ">=3.5.0"
+          },
+          "dependencies": {
+            "com.unity.textmeshpro": "3.0.6"
+          },
+          "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/Releases/com.menoustore.stagecameratrigger-1.1.1.zip",
+          "zipSHA256": "33841d51cea69b8602947ee301e1281880bbcd9de364376078e9fb69583ff593"
         }
       }
     },
@@ -108,6 +127,22 @@
           },
           "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/Releases/com.menoustore.particlerangetrigger-1.0.2.zip",
           "zipSHA256": "09f05c606b47e37e111f7e16c0df8e58e854fa50b46a29b64d2cc6f4fba4bcb4"
+        },
+        "1.0.3": {
+          "name": "com.menoustore.particlerangetrigger",
+          "version": "1.0.3",
+          "displayName": "[worldtools] Particle Range Trigger",
+          "description": "プレイヤーがトリガーColliderに入っている間だけ登録したParticleSystemを再生し、範囲外では停止してCPU/描画コストを省く省エネギミック(UdonSharp)",
+          "unity": "2022.3",
+          "author": {
+            "name": "menou-store",
+            "url": "https://github.com/menou2846"
+          },
+          "vpmDependencies": {
+            "com.vrchat.worlds": ">=3.5.0"
+          },
+          "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/Releases/com.menoustore.particlerangetrigger-1.0.3.zip",
+          "zipSHA256": "56435236bfc1618b1d71d8d8d40055205adf2f6264d4cf3adbf1f0926396b731"
         }
       }
     },
@@ -173,6 +208,96 @@
           },
           "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/Releases/com.menoustore.mantislodbatch-1.1.2.zip",
           "zipSHA256": "2a3d29b14d4906670b42265d106a9dc25178f018afd337f91bba20c4ee269dfc"
+        }
+      }
+    },
+    "com.menoustore.visitorsboard": {
+      "versions": {
+        "0.1.0": {
+          "name": "com.menoustore.visitorsboard",
+          "version": "0.1.0",
+          "displayName": "[worldtools] Visitors Board",
+          "description": "いま居る人と来た人を表示する来場者ボードと、人数の推移グラフ",
+          "unity": "2022.3",
+          "author": {
+            "name": "menou-store",
+            "url": "https://github.com/menou2846"
+          },
+          "dependencies": {
+            "com.unity.textmeshpro": "3.0.6"
+          },
+          "vpmDependencies": {
+            "com.vrchat.worlds": ">=3.5.0"
+          },
+          "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/Releases/com.menoustore.visitorsboard-0.1.0.zip",
+          "zipSHA256": "46fd456497906b5155f072ddda00aecf8afa8ed357daf41701dafaff14824b9f"
+        }
+      }
+    },
+    "com.menoustore.smartteleport": {
+      "versions": {
+        "0.2.0": {
+          "name": "com.menoustore.smartteleport",
+          "version": "0.2.0",
+          "displayName": "[worldtools] Smart Teleport",
+          "description": "暗転つきで移動できるローカル完結のテレポート（Interact/Trigger対応）",
+          "unity": "2022.3",
+          "author": {
+            "name": "menou-store",
+            "url": "https://github.com/menou2846"
+          },
+          "dependencies": {},
+          "vpmDependencies": {
+            "com.vrchat.worlds": ">=3.5.0"
+          },
+          "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/Releases/com.menoustore.smartteleport-0.2.0.zip",
+          "zipSHA256": "efd334299fd0b4388aff3b0a34cedc1f1924ebb305be6e8d2805d0645fdb4b3b"
+        }
+      }
+    },
+    "com.menoustore.worldgimmicks": {
+      "versions": {
+        "0.1.0": {
+          "name": "com.menoustore.worldgimmicks",
+          "version": "0.1.0",
+          "displayName": "[worldtools] World Gimmicks",
+          "description": "両面パネル、濃さを変えられるミラー、声の届く範囲の調整のセット",
+          "unity": "2022.3",
+          "author": {
+            "name": "menou-store",
+            "url": "https://github.com/menou2846"
+          },
+          "dependencies": {
+            "com.unity.textmeshpro": "3.0.6"
+          },
+          "vpmDependencies": {
+            "com.vrchat.worlds": ">=3.7.4"
+          },
+          "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/Releases/com.menoustore.worldgimmicks-0.1.0.zip",
+          "zipSHA256": "1e7ccbfb553523e6a909aaeb4be6e33d4f8c6aee89643139b999551096a51397"
+        }
+      }
+    },
+    "com.menoustore.credittools": {
+      "versions": {
+        "0.1.0": {
+          "name": "com.menoustore.credittools",
+          "version": "0.1.0",
+          "displayName": "[worldtools] Credit Tools",
+          "description": "クレジット掲示板を作るCredit Boardと、素材の作者・規約を管理して書き出すCredit Manager",
+          "unity": "2022.3",
+          "author": {
+            "name": "menou-store",
+            "url": "https://github.com/menou2846"
+          },
+          "dependencies": {
+            "com.unity.textmeshpro": "3.0.6"
+          },
+          "vpmDependencies": {
+            "com.vrchat.worlds": ">=3.7.4"
+          },
+          "url": "https://raw.githubusercontent.com/menou2846/com.menoustore.worldtools/master/Releases/com.menoustore.credittools-0.1.0.zip",
+          "zipSHA256": "0f5c1cbfaf10ece9091fd24027eef68ea07f4d800cc602e8f0ea61d289b909a9"
         }
       }
     }

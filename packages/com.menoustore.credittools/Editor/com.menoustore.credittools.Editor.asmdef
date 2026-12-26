@@ -1,0 +1,13 @@
+{
+  "name": "com.menoustore.credittools.Editor",
+  "references": [
+    "Unity.TextMeshPro",
+    "UnityEngine.UI",
+    "VRC.SDK3",
+    "VRC.SDKBase"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}
